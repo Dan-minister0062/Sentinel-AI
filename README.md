@@ -1,6 +1,6 @@
 # 🛡️ Sentinel AI - Real-Time SIEM & Security Orchestration
 
-![Sentinel AI Dashboard](screenshots/dashboard-main.png)
+![Sentinel AI Dashboard](screenshots/Dashboard1.png)
 
 ## 📖 Overview
 **Sentinel AI** is a custom-built, lightweight Security Information and Event Management (SIEM) platform designed to ingest, analyze, and visualize real-time network attacks. 
